@@ -4,11 +4,24 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
-    <title>VEN</title>
+    <title>Blooméa</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css?v=2.0">
 </head>
 
 <body>
+
+    <!-- Luxury Preloader -->
+    <div id="preloader">
+        <div class="preloader-content">
+            <h1 class="brand-font">Blooméa</h1>
+            <div class="glow-line"></div>
+        </div>
+    </div>
+
+    <!-- Custom Luxury Cursor -->
+    <div class="custom-cursor" id="cursor"></div>
+    <div class="cursor-dot" id="cursor-dot"></div>
 
     <!-- Dynamic Animated Background -->
     <div class="bg-orbs">
@@ -20,7 +33,7 @@
 
     <!-- Precision Engineered Navigation -->
     <nav id="navbar">
-        <div class="logo brand-font">VEN</div>
+        <div class="logo brand-font">Blooméa</div>
 
         <!-- Hamburger Button (Mobile Only) -->
         <button class="hamburger" id="hamburger" aria-label="Toggle Menu" aria-expanded="false">
@@ -34,6 +47,7 @@
             <li><a href="#collection" class="nav-link">Collection</a></li>
             <li><a href="#essence" class="nav-link">The Essence</a></li>
             <li><a href="#shop" class="nav-link">Boutique</a></li>
+            <li><a href="#contact" class="nav-link">Connect</a></li>
         </ul>
     </nav>
 
@@ -41,14 +55,14 @@
     <section id="home" class="hero">
         <div class="hero-content">
             <h1 class="hero-title">The Speed of <br><span class="brand-font">Seduction</span></h1>
-            <p class="hero-subtitle">Step into a world of undeniable allure. <b>VEN</b> merges the deep mystery of
-                obsidian with the intoxicating passion of ruby red. A scent that arrives before you do, and lingers long
+            <p class="hero-subtitle">Step into a world of undeniable allure. <b>Blooméa</b> merges the deep mystery of
+                obsidian with the intoxicating allure of glowing gold. A scent that arrives before you do, and lingers long
                 after you've gone.</p>
             <a href="#collection" class="cta-btn">Discover the Magic</a>
         </div>
 
         <div class="hero-image-container">
-            <img src="ven_hero_bottle_branded_1772284667095.png" alt="Ven Signature Branded Edition">
+            <img src="bloomea_hero_bottle_1774918577886.png" alt="Blooméa Signature Edition">
         </div>
     </section>
 
@@ -62,37 +76,55 @@
         <div class="collection-grid">
             <!-- Bottle 1 -->
             <div class="bottle-showcase reveal" style="transition-delay: 100ms;">
-                <img src="ven_hero_bottle_branded_1772284667095.png" alt="VEN Classic Branded">
+                <img src="bloomea_bottle_1_1774918623387.png" alt="Blooméa Classic">
                 <div class="bottle-info">
-                    <h3 class="bottle-name brand-font">VEN Rouge</h3>
-                    <p class="bottle-desc">The Original Seduction</p>
+                    <h3 class="bottle-name brand-font">Blooméa Classic</h3>
+                    <p class="bottle-desc">The Golden Standard</p>
                 </div>
             </div>
 
             <!-- Bottle 2 -->
             <div class="bottle-showcase reveal" style="transition-delay: 200ms;">
-                <img src="ven_perfume_noir_1772284685009.png" alt="VEN Noir Branded">
+                <img src="bloomea_bottle_2_1774918666032.png" alt="Blooméa Amber">
                 <div class="bottle-info">
-                    <h3 class="bottle-name brand-font">VEN Noir</h3>
-                    <p class="bottle-desc">Midnight Mystery</p>
+                    <h3 class="bottle-name brand-font">Blooméa Amber</h3>
+                    <p class="bottle-desc">Warm Inviting Elixir</p>
                 </div>
             </div>
 
             <!-- Bottle 3 -->
             <div class="bottle-showcase reveal" style="transition-delay: 300ms;">
-                <img src="ven_perfume_crimson_tears_1772284710241.png" alt="VEN Crimson Branded">
+                <img src="bloomea_bottle_3_1774918711587.png" alt="Blooméa Obsidian">
                 <div class="bottle-info">
-                    <h3 class="bottle-name brand-font">VEN Crimson</h3>
-                    <p class="bottle-desc">Passion Unleashed</p>
+                    <h3 class="bottle-name brand-font">Blooméa Obsidian</h3>
+                    <p class="bottle-desc">Dark Mystery</p>
                 </div>
             </div>
 
             <!-- Bottle 4 -->
             <div class="bottle-showcase reveal" style="transition-delay: 400ms;">
-                <img src="ven_perfume_gold_edition_1772284729124.png" alt="VEN Gold Edition">
+                <img src="bloomea_bottle_4_1774918774579.png" alt="Blooméa Crystal">
                 <div class="bottle-info">
-                    <h3 class="bottle-name brand-font">VEN Gold</h3>
-                    <p class="bottle-desc">The Royal Essence</p>
+                    <h3 class="bottle-name brand-font">Blooméa Crystal</h3>
+                    <p class="bottle-desc">Pure Brilliance</p>
+                </div>
+            </div>
+            
+            <!-- Bottle 5 -->
+            <div class="bottle-showcase reveal" style="transition-delay: 500ms;">
+                <img src="bloomea_bottle_5_1774918811132.png" alt="Blooméa Antique">
+                <div class="bottle-info">
+                    <h3 class="bottle-name brand-font">Blooméa Antique</h3>
+                    <p class="bottle-desc">The Timeless Essence</p>
+                </div>
+            </div>
+            
+            <!-- Bottle 6 -->
+            <div class="bottle-showcase reveal" style="transition-delay: 600ms;">
+                <img src="bloomea_bottle_6_1774918845219.png" alt="Blooméa Royal Crown">
+                <div class="bottle-info">
+                    <h3 class="bottle-name brand-font">Blooméa Royal</h3>
+                    <p class="bottle-desc">The Royal Crown</p>
                 </div>
             </div>
         </div>
@@ -101,7 +133,7 @@
     <!-- The Essence/Features Section -->
     <section id="essence" class="features reveal">
         <div class="section-header">
-            <h2 class="section-title brand-font">Why <span>VEN</span>?</h2>
+            <h2 class="section-title brand-font">Why <span>Blooméa</span>?</h2>
             <p class="section-subtitle">The Geometry of Attraction</p>
         </div>
 
@@ -126,31 +158,81 @@
         </div>
     </section>
 
-    <!-- Fragrance Pyramid Section -->
-    <section class="pyramid reveal">
+    <!-- The Ritual Section -->
+    <section class="ritual reveal">
+        <div class="ritual-content">
+            <h2 class="brand-font">The <span>Ritual</span></h2>
+            <p>True luxury is not just worn; it is experienced. Apply Blooméa to the pulse points—the wrists, the base of the throat, and behind the earlobes. Allow the body's natural heat to awaken the dormant gold within the fragrance. Never rub, only press gently, preserving the delicate molecular structure of the mythical ingredients.</p>
+        </div>
+    </section>
+
+    <!-- The Golden Alchemy Section -->
+    <section class="alchemy reveal">
         <div class="section-header">
-            <h2 class="section-title brand-font">The <span>Pyramid</span></h2>
-            <p class="section-subtitle">Anatomy of Seduction</p>
+            <h2 class="section-title brand-font">The <span>Golden</span> Alchemy</h2>
+            <p class="section-subtitle">Born From Mythical Ingredients</p>
         </div>
 
-        <div class="pyramid-container">
-            <div class="pyramid-level top-note reveal" style="transition-delay: 100ms;">
-                <h3 class="brand-font">Top Notes</h3>
-                <p>Spicy Saffron, Bitter Almond, Black Cherry</p>
-                <span class="note-desc">The explosive, head-turning introduction.</span>
+        <div class="alchemy-grid">
+            <div class="alchemy-card reveal" style="transition-delay: 100ms;">
+                <img src="bloomea_ing_amber_1774920818981.png" alt="Tears of Amber">
+                <div class="alchemy-info">
+                    <h3 class="brand-font">Tears of Amber</h3>
+                    <p>Fossilized golden resin, radiating deep primordial warmth.</p>
+                </div>
             </div>
+            <div class="alchemy-card reveal" style="transition-delay: 250ms;">
+                <img src="bloomea_ing_oud_1774920885374.png" alt="Midnight Oud">
+                <div class="alchemy-info">
+                    <h3 class="brand-font">Midnight Oud</h3>
+                    <p>Rare dark wood streaked with veins of pure liquid gold.</p>
+                </div>
+            </div>
+            <div class="alchemy-card reveal" style="transition-delay: 400ms;">
+                <img src="bloomea_ing_saffron_1774920930672.png" alt="Golden Saffron">
+                <div class="alchemy-info">
+                    <h3 class="brand-font">Golden Saffron</h3>
+                    <p>Hand-harvested crimson threads dusted with genuine gold flakes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
 
-            <div class="pyramid-level heart-note reveal" style="transition-delay: 250ms;">
-                <h3 class="brand-font">Heart Notes</h3>
-                <p>Egyptian Jasmine, Deep Red Rose, Cedarwood</p>
-                <span class="note-desc">The warm, intoxicating emotional core.</span>
+    <!-- The Elite Whispers Section -->
+    <section class="whispers reveal">
+        <div class="section-header">
+            <h2 class="section-title brand-font">Elite <span>Whispers</span></h2>
+            <p class="section-subtitle">What The World Says</p>
+        </div>
+        <div class="whispers-grid">
+            <div class="whisper-card">
+                <i class="fas fa-quote-left"></i>
+                <p>"A fragrance that commands the room before you enter and lingers as an unforgettable memory."</p>
+                <span class="author brand-font">- Editor in Chief, VOGUE</span>
             </div>
+            <div class="whisper-card">
+                <i class="fas fa-quote-left"></i>
+                <p>"Blooméa is not merely a scent; it is an aura of absolute power and undeniable mystery."</p>
+                <span class="author brand-font">- His Royal Highness</span>
+            </div>
+            <div class="whisper-card">
+                <i class="fas fa-quote-left"></i>
+                <p>"I have smelled thousands of perfumes, but this golden elixir is unparalleled in modern history."</p>
+                <span class="author brand-font">- Master Perfumer, Paris</span>
+            </div>
+        </div>
+    </section>
 
-            <div class="pyramid-level base-note reveal" style="transition-delay: 400ms;">
-                <h3 class="brand-font">Base Notes</h3>
-                <p>Ambergris, Dark Musk, Madagascar Vanilla</p>
-                <span class="note-desc">The unforgettable, long-lasting memory.</span>
-            </div>
+    <!-- The Secret Vault Section -->
+    <section class="vault reveal">
+        <div class="vault-content reveal">
+            <h2 class="section-title brand-font">The <span>Secret</span> Society</h2>
+            <p class="section-subtitle">For those who command the room.</p>
+            <p class="vault-desc">Membership to the Blooméa Elite grants exclusive access to bespoke creations, private exhibitions, and the legendary 24K Bespoke Edition.</p>
+            <form class="vault-form" onsubmit="return false;">
+                <input type="email" placeholder="Enter your email to request the key..." required>
+                <button class="cta-btn submit-btn">Request Invitation</button>
+            </form>
         </div>
     </section>
 
@@ -163,7 +245,7 @@
 
         <div class="checkout-container">
             <div class="product-preview">
-                <img src="ven_hero_bottle_branded_1772284667095.png" alt="Ven Purchase">
+                <img src="bloomea_hero_bottle_1774918577886.png" alt="Blooméa Purchase">
                 <div class="price-tag brand-font">
                     <span class="currency">$</span>249<span class="cents">.00</span>
                 </div>
@@ -176,10 +258,12 @@
                     <div class="input-group">
                         <label>Select Edition</label>
                         <select>
-                            <option>VEN Rouge (Classic)</option>
-                            <option>VEN Obsidian (Dark)</option>
-                            <option>VEN Crimson (Tear)</option>
-                            <option>VEN Gold (Royal)</option>
+                            <option>Blooméa Classic</option>
+                            <option>Blooméa Amber</option>
+                            <option>Blooméa Obsidian</option>
+                            <option>Blooméa Crystal</option>
+                            <option>Blooméa Antique</option>
+                            <option>Blooméa Royal Crown</option>
                         </select>
                     </div>
                     <div class="input-group">
@@ -200,10 +284,66 @@
         </div>
     </section>
 
+    <!-- FAQ / Bespoke Concerns -->
+    <section id="faq" class="faq reveal">
+        <div class="section-header">
+            <h2 class="section-title brand-font">Bespoke <span>Concerns</span></h2>
+            <p class="section-subtitle">Your Inquiries Answered</p>
+        </div>
+        <div class="faq-container">
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3 class="brand-font">Is the 24K gold dust real?</h3>
+                    <i class="fas fa-plus icon-plus"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Yes. Every bottle of Blooméa Royal Crown and Classic Edition contains genuine 24-karat gold flakes that dissolve flawlessly onto the skin, leaving a subtle, radiant glow.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3 class="brand-font">How long does the fragrance last?</h3>
+                    <i class="fas fa-plus icon-plus"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Engineered as a pure Extrait de Parfum, Blooméa boasts an unprecedented longevity of 24 to 36 hours on the skin, and up to a week on fine fabrics.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3 class="brand-font">Can I order a custom engraved bottle?</h3>
+                    <i class="fas fa-plus icon-plus"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Exclusive members of the Inner Circle can request bespoke engraving services through the Secret Vault section. Each engraving is handcrafted by master artisans.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Connect With Blooméa Section -->
+    <section id="contact" class="socials reveal">
+        <div class="section-header">
+            <h2 class="section-title brand-font">Join The <span>Inner Circle</span></h2>
+            <p class="section-subtitle">Connect With Us</p>
+        </div>
+        <div class="social-links">
+            <a href="#" class="social-icon" aria-label="Facebook">
+                <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="#" class="social-icon" aria-label="Instagram">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="#" class="social-icon" aria-label="WhatsApp">
+                <i class="fab fa-whatsapp"></i>
+            </a>
+        </div>
+    </section>
+
     <!-- Footer -->
     <footer>
-        <div class="footer-logo brand-font">VEN</div>
-        <p class="footer-text">© 2026 VEN Fragrances. The Art of Seduction.</p>
+        <div class="footer-logo brand-font">Blooméa</div>
+        <p class="footer-text">© 2026 Blooméa Fragrances. The Art of Seduction.</p>
     </footer>
 
     <script src="script.js"></script>
